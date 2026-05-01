@@ -1,5 +1,5 @@
 import os
-import pymysql
+import mysql.connector
 from dotenv import load_dotenv
 
 # Load environment variables
@@ -11,7 +11,7 @@ if not database_url:
     exit(1)
 
 # Extract password from the connection string
-# Format: mysql+pymysql://root:PASSWORD@localhost:3306/business_listings_db
+# Format: mysql+mysqlconnector://root:PASSWORD@localhost:3306/business_listings_db
 try:
     auth_part = database_url.split("://")[1].split("@")[0]
     username = auth_part.split(":")[0]
@@ -23,7 +23,7 @@ except Exception as e:
 try:
     print(f"Connecting to MySQL as '{username}'...")
     # Connect without specifying a database to create it first
-    connection = pymysql.connect(
+    connection = mysql.connector.connect(
         host='localhost',
         user=username,
         password=password,

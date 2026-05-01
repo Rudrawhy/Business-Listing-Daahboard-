@@ -1,13 +1,13 @@
 import React from 'react';
 import { BarChart, Bar, PieChart, Pie, Cell, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
 
-const COLORS = ['#3b82f6', '#8b5cf6', '#ec4899', '#10b981', '#f59e0b', '#6366f1'];
+const COLORS = ['#ff0000', '#cc0000', '#990000', '#ffffff', '#e5e7eb', '#9ca3af'];
 
 const CustomTooltip = ({ active, payload, label }) => {
   if (active && payload && payload.length) {
     return (
       <div style={{
-        background: 'rgba(15, 23, 42, 0.9)',
+        background: 'rgba(20, 20, 20, 0.9)',
         border: '1px solid rgba(255,255,255,0.1)',
         padding: '10px',
         borderRadius: '8px',
@@ -20,7 +20,7 @@ const CustomTooltip = ({ active, payload, label }) => {
   return null;
 };
 
-export const CustomBarChart = ({ data, dataKey = "value", nameKey = "name", color = "#8b5cf6" }) => {
+export const CustomBarChart = ({ data, dataKey = "value", nameKey = "name", color = "#ff0000" }) => {
   return (
     <ResponsiveContainer width="100%" height="100%">
       <BarChart data={data} margin={{ top: 20, right: 30, left: 0, bottom: 20 }}>

@@ -1,9 +1,8 @@
-fastapi==0.110.0
-uvicorn==0.28.0
-sqlalchemy==2.0.28
-pymysql==1.1.0
-pydantic==2.6.4
-playwright==1.42.0
-beautifulsoup4==4.12.3
-requests==2.31.0
-python-dotenv==1.0.1
+fastapi
+uvicorn
+sqlalchemy
+mysql-connector-python
+pydantic
+beautifulsoup4
+requests
+python-dotenv
